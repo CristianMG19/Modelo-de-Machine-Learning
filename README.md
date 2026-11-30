@@ -40,7 +40,7 @@ Construir y evaluar un modelo que permita estimar los valores faltantes a partir
 
 ## Archivos del repositorio
 
-- `LlenadoConRF_documentacion_basica.ipynb`: código del proyecto.
+- `LlenadoConRF1.1.ipynb`: código del proyecto.
 - `25001.txt`: conjunto de datos hidrometeorológicos.
 - `README.md`: documentación general del proyecto.
 
